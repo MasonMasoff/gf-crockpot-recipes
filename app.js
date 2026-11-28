@@ -158,7 +158,7 @@
               <p><strong>Serve:</strong> ${esc(r.serve)}</p>
               <p><strong>Leftovers:</strong> ${esc(r.leftovers)}</p>
             </div>
-            ${r.source ? `<p class="source"><strong>Checked against:</strong> <a href="${esc(r.source.url)}" target="_blank" rel="noopener">${esc(r.source.name)}</a>. ${r.source.note}</p>` : ""}
+            ${r.source ? `<p class="source"><strong>Checked against:</strong> ${r.source.url ? `<a href="${esc(r.source.url)}" target="_blank" rel="noopener">${esc(r.source.name)}</a>` : esc(r.source.name)}. ${r.source.note}</p>` : ""}
           </div>
         </div>
         <a class="to-top" href="#recipes">↑ All recipes</a>
@@ -212,7 +212,7 @@
               <p><strong>Serve:</strong> ${esc(r.serve)}</p>
               <p><strong>Leftovers:</strong> ${esc(r.leftovers)}</p>
             </div>
-            ${r.source ? `<p class="source"><strong>Checked against:</strong> <a href="${esc(r.source.url)}" target="_blank" rel="noopener">${esc(r.source.name)}</a>. ${r.source.note}</p>` : ""}
+            ${r.source ? `<p class="source"><strong>Checked against:</strong> ${r.source.url ? `<a href="${esc(r.source.url)}" target="_blank" rel="noopener">${esc(r.source.name)}</a>` : esc(r.source.name)}. ${r.source.note}</p>` : ""}
           </div>
         </div>
         <a class="to-top" href="#gluten">↑ Contains gluten</a>

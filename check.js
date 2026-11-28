@@ -34,7 +34,7 @@ for (const r of RECIPES) {
   seenIds.add(r.id);
   for (const f of ["title", "cuisine", "blurb", "best", "prep", "ipTotal", "scTotal", "serve", "leftovers"])
     if (!r[f]) err(r, `missing ${f}`);
-  if (!r.source || !r.source.url || !r.source.note) warn(r, "missing source {name,url,note}");
+  if (!r.source || !r.source.name || !r.source.note) warn(r, "missing source {name,note} (url is optional when the recipe came from pasted text or a photo)");
   if (!Array.isArray(r.gf) || r.gf.length === 0) err(r, "missing gf-checks list (`gf: [...]`)");
   if (!r.ip || !r.ip.length) err(r, "missing Instant Pot steps");
   if (!r.sc || !r.sc.length) err(r, "missing slow cooker steps");
@@ -64,7 +64,7 @@ for (const r of GLUTEN_RECIPES) {
   if (seenIds.has(r.id)) err(r, "id also used in RECIPES");
   seenIds.add(r.id);
   for (const f of ["title", "cuisine", "blurb", "serve", "leftovers"]) if (!r[f]) err(r, `missing ${f}`);
-  if (!r.source || !r.source.url || !r.source.note) warn(r, "missing source {name,url,note}");
+  if (!r.source || !r.source.name || !r.source.note) warn(r, "missing source {name,note} (url is optional when the recipe came from pasted text or a photo)");
   if (!Array.isArray(r.contains) || r.contains.length === 0) err(r, "missing `contains` list of gluten ingredients");
   if (!r.steps || !r.steps.length) err(r, "missing steps");
   for (const g of r.ingredients || []) for (const i of g.items) {

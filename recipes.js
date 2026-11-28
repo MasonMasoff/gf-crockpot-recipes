@@ -12,7 +12,7 @@
  *   gf   true = must carry a gluten-free label / needs a label check
  *   opt  optional
  *
- * Recipe `source` = a published recipe this one was checked against (timings/method), plus how ours differs.
+ * Recipe `source` = (url is optional when the recipe came from pasted text or a photo, so say so in `note`) a published recipe this one was checked against (timings/method), plus how ours differs.
  */
 
 const AISLES = [
@@ -297,6 +297,62 @@ const RECIPES = [
     ],
     serve: "Ladle over the GF pasta. Add a green salad or GF crackers if you like.",
     leftovers: "Store the pasta separately from the soup, or it soaks up the broth. The soup (without pasta) freezes well for up to 3 months.",
+  },
+
+  {
+    id: "creamy-chicken-and-noodles",
+    source: { name: "Recipe Center (printed copy, no URL)", note: "From a printed recipe card, so there is no link. Theirs serves 6 and cooks 8–9 hr low / 4–4½ hr high. It uses <strong>two cans of condensed cream of chicken soup</strong> and <strong>wide egg noodles</strong> (both contain wheat), swapped here for a cornstarch-and-cream sauce and GF pasta. Ours is scaled to 4 servings. The Instant Pot steps are ours, not from the card." },
+    title: "Creamy Chicken & Noodles",
+    cuisine: "Comfort",
+    blurb: "Tender chicken and vegetables in a creamy sauce over noodles. The sauce is homemade with cornstarch instead of canned cream-of-chicken soup.",
+    best: "Slow Cooker",
+    prep: "20 min",
+    ipTotal: "~55 min",
+    scTotal: "8–9 hr on low",
+    gf: [
+      "<strong>Canned cream-of-chicken soup is not safe.</strong> Many brands contain wheat flour. This version makes the sauce from GF broth, cream and cornstarch instead.",
+      "Chicken broth: must be labeled GF.",
+      "<strong>Wide egg noodles contain wheat.</strong> Use GF pasta, cooked in its own clean pot with fresh water and drained in a well-washed colander.",
+      "Thicken only with cornstarch, added at the end. Never use all-purpose flour.",
+    ],
+    ingredients: [
+      { title: "", items: [
+        { q: 3, u: "", n: "carrot", prep: "sliced", a: P },
+        { q: 1, u: "", n: "yellow onion", prep: "chopped", a: P },
+        { q: 2, u: "", n: "celery stalk", prep: "sliced", a: P },
+        { q: 1, u: "tbsp", n: "fresh parsley", prep: "snipped", a: P },
+        { q: 1, u: "", n: "bay leaf", pl: "bay leaves", a: SP },
+        { q: 2, u: "", n: "chicken leg (drumstick-thigh)", pl: "chicken legs (drumstick-thigh)", prep: "about 1½ lb total, skinned", a: M },
+        { q: 1.5, u: "cup", n: "chicken broth", gf: true, a: C },
+        { q: 1, u: "tsp", n: "dried thyme", prep: "crushed", a: SP },
+        { q: 0.25, u: "tsp", n: "black pepper", a: ST },
+        { q: 0.5, u: "cup", n: "heavy cream", a: D },
+        { q: 2, u: "tbsp", n: "cornstarch", a: SP },
+        { q: 2/3, u: "cup", n: "frozen peas", a: F },
+        { q: 0.5, u: "tsp", n: "kosher salt", prep: "to taste", opt: true, a: ST },
+      ]},
+      { title: "To serve", items: [
+        { q: 7, u: "oz", n: "GF pasta (penne or rotini)", prep: "or any wide GF shape", gf: true, a: G },
+      ]},
+    ],
+    ip: [
+      "Put the carrots, onion, celery, parsley and bay leaf in the pot. Pour in the broth and stir in the thyme and pepper. Set the skinned chicken on top.",
+      "Seal and cook on <strong>High Pressure 12 min</strong>, then <strong>natural release 10 min</strong>.",
+      "Remove the chicken and discard the bay leaf. Pull the meat off the bones, discard the bones, and cut the meat into bite-size pieces.",
+      "Set to Sauté. Whisk the cream and cornstarch together, stir it in, and simmer 2–3 min until thickened. Stir in the peas and the chicken and heat through.",
+      "Meanwhile, cook the GF pasta in a separate pot of salted water until just tender, then drain.",
+      "Season with salt and pepper, then pour the chicken mixture over the noodles and toss gently.",
+    ],
+    sc: [
+      "Put the carrots, onion, celery, parsley and bay leaf in the slow cooker. Set the skinned chicken on top.",
+      "Stir the broth, thyme and pepper together and pour over.",
+      "Cook on <strong>low 8–9 hr</strong> (or high 4–4½ hr) until the chicken is falling off the bone. <em>A small load in a big crock cooks fast, so start checking at the shortest time.</em>",
+      "Remove the chicken and discard the bay leaf. Cool it slightly, pull the meat off the bones, discard the bones, and cut the meat into bite-size pieces.",
+      "Whisk the cream and cornstarch together and stir into the cooker with the peas. Cook on high 15–20 min until thickened, then stir in the chicken.",
+      "Meanwhile, cook the GF pasta in a separate pot of salted water until just tender, then drain. Season, then pour the chicken mixture over the noodles and toss gently.",
+    ],
+    serve: "Serve over the GF noodles. A green salad is all it needs.",
+    leftovers: "Store the noodles separately from the chicken mixture so they don't soak up the sauce. Thin the sauce with a splash of broth when reheating.",
   },
 
   // ───────────────────────────── ITALIAN ─────────────────────────────
